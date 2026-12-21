@@ -7,9 +7,7 @@ public:
             while(strs[i].find(ans)!=0){
                 ans.pop_back();
 
-                if(ans==""){
-                    return "";
-                }
+               
             }
         }
         return ans;
